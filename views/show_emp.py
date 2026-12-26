@@ -12,7 +12,7 @@ def render():
             "Email", "DOB", "Join Date", "Department", "Salary"
         ]
         st.dataframe(
-            [{col: emp[col] for col in display_cols}
+            [{col: emp.get(col, "") for col in display_cols}
                 for emp in st.session_state.employees],
             use_container_width=True
         )
