@@ -1,0 +1,26 @@
+[
+  {
+    "Employee Key": "EMP001",
+    "Name": "Aarav Sharma",
+    "Department": "Engineering",
+    "Salary": 720000.0
+  },
+  {
+    "Employee Key": "EMP002",
+    "Name": "Priya Nair",
+    "Department": "Design",
+    "Salary": 650000.0
+  },
+  {
+    "Employee Key": "EMP003",
+    "Name": "Rohan Verma",
+    "Department": "Operations",
+    "Salary": 540000.0
+  },
+  {
+    "Employee Key": "EMP004",
+    "Name": "Sneha Reddy",
+    "Department": "HR",
+    "Salary": 600000.0
+  }
+]

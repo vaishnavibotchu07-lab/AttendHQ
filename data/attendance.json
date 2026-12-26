@@ -1,0 +1,20 @@
+{
+    "2026-12-24": {
+        "EMP001": "Present",
+        "EMP002": "Present",
+        "EMP003": "Leave",
+        "EMP004": "Present"
+    },
+    "2026-12-25": {
+        "EMP001": "Present",
+        "EMP002": "Absent",
+        "EMP003": "Present",
+        "EMP004": "Present"
+    },
+    "2026-12-26": {
+        "EMP001": "Present",
+        "EMP002": "Present",
+        "EMP003": "Present",
+        "EMP004": "Leave"
+    }
+}
